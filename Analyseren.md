@@ -23,4 +23,5 @@ Hier is mijn schets voor de basis van mijn project met verschillende secties.
 <img width="902" height="2138" alt="Untitled-2025-07-16-1500" src="https://github.com/user-attachments/assets/2f43fd3b-e29e-4db9-9ea9-9bfada0e9ec8" />
 
 # Project Board
+<img width="1391" height="658" alt="image" src="https://github.com/user-attachments/assets/9098383b-9a42-4fbe-8154-1c9390a5a4df" />
 Zoals in de foto heb ik mijn take verdeeld voor een goede organisatie https://github.com/users/justbedamonbaan/projects/3/views/1
