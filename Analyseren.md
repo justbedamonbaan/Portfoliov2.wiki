@@ -21,3 +21,6 @@ Ik maak in dit project onderandere gebruik van React en node voor de tools gebru
 
 Hier is mijn schets voor de basis van mijn project met verschillende secties.
 <img width="902" height="2138" alt="Untitled-2025-07-16-1500" src="https://github.com/user-attachments/assets/2f43fd3b-e29e-4db9-9ea9-9bfada0e9ec8" />
+
+# Project Board
+Zoals in de foto heb ik mijn take verdeeld voor een goede organisatie https://github.com/users/justbedamonbaan/projects/3/views/1
